@@ -1,1 +1,1 @@
-something
+[Bruteforce List 1. option](https://github.com/MasterOfBrainstorming/Python2.7/blob/master/Documents/Bruteforce%20list%20option.pdf)
